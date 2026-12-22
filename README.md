@@ -13,9 +13,6 @@ A visitor presses the bell, the camera takes a photo, and the door can be opened
 | HW-221 level shifter | Connects the 5 V UNO and the 3.3 V ESP32-CAM over UART |
 | ESP32-C6 | Indoor unit: its LED signals a ring, its BOOT button opens the door |
 
-## Roadmap
-
-- [ ] The button moves the servo (UNO alone)
-- [ ] UNO and ESP32-CAM exchange `RING` and `OPEN` commands
-- [ ] A ring takes a photo and shows it on the web page
-- [ ] The ESP32-C6 signals a ring and opens the latch wirelessly
+## Logs
+Tested the camera through wifi
+Tested the servo and connected it to an actual door (a Lego door)
