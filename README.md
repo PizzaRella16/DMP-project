@@ -14,8 +14,10 @@ A visitor presses the bell, the camera takes a photo, and the door can be opened
 | ESP32-C6 | Indoor unit: its LED signals a ring, its BOOT button opens the door |
 
 ## Logs
-Tested the camera through wifi
-Tested the servo and connected it to an actual door (a Lego door)
-The door now opens when a button is pressed, then closes after a few seconds
-Added a buzzer as the dorbell sound
-The door now opens only when Arduino receives the command OPEN
+Var1: \
+Tested the servo and connected it to an actual door (a Lego door) \
+The door now opens when a button is pressed, then closes after a few seconds \
+
+Var2: \
+Added a buzzer as the dorbell sound \
+The door now opens only when Arduino receives the command OPEN \
